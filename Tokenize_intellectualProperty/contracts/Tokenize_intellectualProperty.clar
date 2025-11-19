@@ -188,7 +188,6 @@
     (ok true)
   )
 )
-
 (define-public (cancel-listing (ip-id uint))
   (let
     (
