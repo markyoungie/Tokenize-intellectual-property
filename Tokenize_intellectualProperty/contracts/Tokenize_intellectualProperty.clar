@@ -282,7 +282,6 @@
     (ok true)
   )
 )
-
 (define-public (revoke-license (ip-id uint) (licensee principal))
   (let
     (
