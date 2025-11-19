@@ -251,7 +251,6 @@
     (ok true)
   )
 )
-
 (define-public (grant-license 
     (ip-id uint) 
     (licensee principal) 
