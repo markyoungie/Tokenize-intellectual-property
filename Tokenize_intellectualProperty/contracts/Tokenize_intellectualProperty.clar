@@ -164,7 +164,6 @@
     (ok true)
   )
 )
-
 (define-public (list-tokens-for-sale (ip-id uint) (amount uint) (price-per-token uint))
   (let
     (
