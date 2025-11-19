@@ -43,7 +43,6 @@
     is-listed: bool
   }
 )
-
 (define-map royalty-earnings
   { ip-id: uint, beneficiary: principal }
   { amount: uint }
